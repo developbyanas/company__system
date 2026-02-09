@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Company System</title>
+ 
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+
+
+</head>
+
+<body>
+
+<h2>Search Worker</h2>
+<form method="POST">
+  <input name="qid" placeholder="Enter QID">
+  <button type="submit">Search</button>
+</form>
+
+{% if worker and not worker.error %}
+<div class="box">
+  <h3>Edit Worker</h3>
+  <form method="POST" action="/save">
+    NAME:
+    <input type="hidden" name="qid" value="{{ worker.qid }}">
+    <input name="name" value="{{ worker.name }}" placeholder="Name">
+    TRADE:
+    <input name="trade" value="{{ worker.trade }}" placeholder="Trade">
+    PASSPORT:
+    <input name="passport" value="{{ worker.passport }}" placeholder="Passport">
+    MOBILE-NO:
+    <input name="mobile_no" value="{{ worker.mobile_no }}" placeholder="Mobile">
+    SALARY:
+    <input name="salary" value="{{ worker.salary }}" placeholder="Salary">
+    FOOD:
+    <input name="food" value="{{ worker.food }}" placeholder="Food">
+    CAMP:
+    <input name="camp" value="{{ worker.camp }}" placeholder="Camp">
+    {% if worker.extra %}
+<hr>
+<h3>Other Details</h3>
+<ul>
+  {% for k, v in worker.extra.items() %}
+    <li><b>{{ k }}:</b> {{ v }}</li>
+  {% endfor %}
+</ul>
+{% endif %}
+    OFFER-DATE:
+    <input name="offerDate" value="{{ worker.offerDate }}" placeholder="Offer Date">
+    OFFER-LETTER:
+
+    
+
+    <textarea name="docText" rows="6">{{ worker.docText }}</textarea>
+    <hr>
+
+<button type="button" onclick="toggleExtra()">Add Any Other Details</button>
+
+<div id="extraBox" style="display:none; margin-top:10px;">
+  <input name="extra_key" placeholder="Heading ">
+  <input name="extra_value" placeholder="Details">
+</div>
+
+
+
+
+
+<hr>
+    <button type="submit">Save Changes</button>
+  </form>
+</div>
+
+<div class="box">
+  <h3>Attendance</h3>
+  <form method="POST" action="/attendance">
+    <input type="hidden" name="qid" value="{{ worker.qid }}">
+    <select name="status" onchange="document.getElementById('leaveBox').style.display = this.value=='leave'?'block':'none'">
+      <option value="present">Present</option>
+      <option value="absent">Absent</option>
+      <option value="leave">Leave</option>
+    </select>
+
+    <div id="leaveBox" style="display:none;">
+      From: <input type="date" name="leave_from">
+      To: <input type="date" name="leave_to">
+      Reason: <input name="leave_reason">
+    </div>
+    {% if worker.attendance.leave and worker.attendance.leave.from %}
+<div class="box">
+  <h3>Leave Details</h3>
+  <p><b>From:</b> {{ worker.attendance.leave.from }}</p>
+  <p><b>To:</b> {{ worker.attendance.leave.to }}</p>
+  <p><b>Reason:</b> {{ worker.attendance.leave.reason }}</p>
+</div>
+{% endif %}
+
+    <button type="submit">Save Attendance</button>
+  </form>
+</div>
+
+{% if worker.attendance.daily %}
+<div class="box">
+  <h3>Attendance History</h3>
+  <ul>
+    {% for d, s in worker.attendance.daily.items() %}
+      <li>{{ d }} : {{ s }}</li>
+    {% endfor %}
+  </ul>
+</div>
+{% endif %}
+
+<div class="box">
+  <h3>Generated Offer Letter</h3>
+  {{ final_text }}
+</div>
+{% endif %}
+
+<hr>
+
+<div class="box">
+  <h2>Add New Worker</h2>
+  <form method="POST" action="/save">
+    <input name="qid" placeholder="QID">
+    <input name="name" placeholder="Name">
+    <input name="trade" placeholder="Trade">
+    <input name="passport" placeholder="Passport">
+    <input name="mobile_no" placeholder="Mobile">
+    <input name="salary" placeholder="Salary">
+    <input name="food" placeholder="Food">
+    <input name="camp" placeholder="Camp">
+    <input name="offerDate" placeholder="Offer Date">
+    <textarea name="docText" rows="6"></textarea>
+    <button type="submit">Add Worker</button>
+  </form>
+</div>
+<script>
+function toggleExtra() {
+  let box = document.getElementById("extraBox");
+  box.style.display =
+    (box.style.display === "none" || box.style.display === "")
+      ? "block"
+      : "none";
+}
+</script>
+</body>
+</html>

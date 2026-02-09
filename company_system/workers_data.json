@@ -1,0 +1,488 @@
+{
+  "29205017383": {
+    "name": "MUHAMMAD ABDUL KHAYER",
+    "trade": "ELECTRICIAN",
+    "qid": "29205017383",
+    "qid_exp": "06.10.2026",
+    "passport": "EM0831315",
+    "pass_exp": "03.09.2029",
+    "mobile_no": "33425180",
+    "salary": "1000",
+    "food": "300",
+    "camp": "AL-NASR",
+    "offerDate": "UNDEFINED",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}",
+    "extra": {
+      "DRIVER NUM": "ISKNDA"
+    }
+  },
+  "29458613043": {
+    "name": "IRFAN ULLAH",
+    "trade": "ELECTRICIAN",
+    "qid": "29458613043",
+    "qid_exp": "22.07.2026",
+    "passport": "HE2741832",
+    "pass_exp": "1.08.2028",
+    "mobile_no": "30477911",
+    "salary": "1000",
+    "food": "300",
+    "camp": "AL-NASR",
+    "offerDate": "19.05.2025",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}",
+    "extra": {}
+  },
+  "30158608367": {
+    "name": "ALI HAIDER",
+    "trade": "HELPER",
+    "qid": "30158608367",
+    "qid_exp": "06.01.2026",
+    "passport": "FD6976381",
+    "pass_exp": "26.01.2033",
+    "mobile_no": "71278225",
+    "salary": "1000",
+    "food": "300",
+    "camp": "BIRKAWAT STORE",
+    "offerDate": "19.05.2025",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "29358603823": {
+    "name": "MUHAMMAD TANVEER",
+    "trade": "HELPER",
+    "qid": "29358603823",
+    "qid_exp": "06.01.2026",
+    "passport": "DZ7799783",
+    "pass_exp": "30.01.2035",
+    "mobile_no": "74758261",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-55",
+    "offerDate": "31.05.2025",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "28858605918": {
+    "name": "WASEEM AKRAM",
+    "trade": "HELPER",
+    "qid": "28858605918",
+    "qid_exp": "23.07.2026",
+    "passport": "BP1326394",
+    "pass_exp": "17.04.2029",
+    "mobile_no": "77159703",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-55",
+    "offerDate": "19.05.2025",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "29058614274": {
+    "name": "ARFAN MUHAMMAD",
+    "trade": "HELPER",
+    "qid": "29058614274",
+    "qid_exp": "24.07.2026",
+    "passport": "CQ1987173",
+    "pass_exp": "08.11.2026",
+    "mobile_no": "70592259",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-55",
+    "offerDate": "19.05.2026",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "27958605382": {
+    "name": "ASLAM MAQBOOL",
+    "trade": "HELPER",
+    "qid": "27958605382",
+    "qid_exp": "23.07.2026",
+    "passport": "DC0152984",
+    "pass_exp": "30.08.2031",
+    "mobile_no": "30371545",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-55",
+    "offerDate": "19.05.2025",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "30358610793": {
+    "name": "MUHAMMAD IRFAN",
+    "trade": "HELPER",
+    "qid": "30358610793",
+    "qid_exp": "24.07.2026",
+    "passport": "MK1980241",
+    "pass_exp": "03.10.2034",
+    "mobile_no": "30371545",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-55",
+    "offerDate": "19.05.2025",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "29358611549": {
+    "name": "SAID ALI SHAH",
+    "trade": "HELPER",
+    "qid": "29358611549",
+    "qid_exp": "23.08.2025",
+    "passport": "SE5155371",
+    "pass_exp": "01.04.2026",
+    "mobile_no": "55721150",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-39",
+    "offerDate": "19.07.2024",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "362025143625": {
+    "name": "EHTISHAM",
+    "trade": "HELPER",
+    "qid": "362025143625",
+    "qid_exp": "UNDEFINED",
+    "passport": "QV6916641",
+    "pass_exp": "05.09.2029",
+    "mobile_no": "70211621",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-39",
+    "offerDate": "UNDEFINED",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "29158611704": {
+    "name": "IRFAN UL HAQ",
+    "trade": "HELPER",
+    "qid": "29158611704",
+    "qid_exp": "12.11.2025",
+    "passport": "BN6391513",
+    "pass_exp": "17.08.2033",
+    "mobile_no": "50113836",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-39",
+    "offerDate": "17.09.2024",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "30058613791": {
+    "name": "IMRAN SHABBIR",
+    "trade": "HELPER",
+    "qid": "30058613791",
+    "qid_exp": "28.08.2026",
+    "passport": "UNDEFINED",
+    "pass_exp": "UNDEFINED",
+    "mobile_no": "72051839",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-39",
+    "offerDate": "27.10.2025",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "29058611829": {
+    "name": "RIZWAN AHMAD",
+    "trade": "HELPER",
+    "qid": "29058611829",
+    "qid_exp": "22.09.2025",
+    "passport": "SR1170651",
+    "pass_exp": "24.01.2032",
+    "mobile_no": "33129438",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-39",
+    "offerDate": "20.07.2024",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "30158610369": {
+    "name": "Zakir Tanoli",
+    "trade": "HELPER",
+    "qid": "30158610369",
+    "qid_exp": "14.09.2025",
+    "passport": "AG7702152",
+    "pass_exp": "26.08.2029",
+    "mobile_no": "55606205",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-39",
+    "offerDate": "19.07.2024",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "29858611943": {
+    "name": "MOHSIN KHAN",
+    "trade": "HELPER",
+    "qid": "29858611943",
+    "qid_exp": "14.09.2025",
+    "passport": "YD4140351",
+    "pass_exp": "01.02.2027",
+    "mobile_no": "55688051",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-39",
+    "offerDate": "05.08.2024",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "30158609841": {
+    "name": "ZEESHAN YASEEN",
+    "trade": "HELPER",
+    "qid": "30158609841",
+    "qid_exp": "05.07.2026",
+    "passport": "SQ6809522",
+    "pass_exp": "30.09.2028",
+    "mobile_no": "77945367",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-39",
+    "offerDate": "30.08.2024",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "29758612952": {
+    "name": "MUHAMMAD SULEMAN",
+    "trade": "MASON",
+    "qid": "29758612952",
+    "qid_exp": "24.07.2026",
+    "passport": "QFS757981",
+    "pass_exp": "05.12.2028",
+    "mobile_no": "31467984",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-55",
+    "offerDate": "UNDEFINED",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "30058611666": {
+    "name": "AKHTAR MUNIR",
+    "trade": "HELPER",
+    "qid": "30058611666",
+    "qid_exp": "12.11.2025",
+    "passport": "DE0727062",
+    "pass_exp": "13.11.2028",
+    "mobile_no": "33848165",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-39",
+    "offerDate": "16.09.2024",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "30058611618": {
+    "name": "MUHAMMAD ARSLAN",
+    "trade": "WELDER",
+    "qid": "30058611618",
+    "qid_exp": "12.11.2025",
+    "passport": "GW1919132",
+    "pass_exp": "06.06.2028",
+    "mobile_no": "66032320",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-39",
+    "offerDate": "29.09.2024",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "29558613098": {
+    "name": "ASAD GHALIB",
+    "trade": "HELPER",
+    "qid": "29558613098",
+    "qid_exp": "03.09.2026",
+    "passport": "BD1874062",
+    "pass_exp": "18.09.2027",
+    "mobile_no": "33559368",
+    "salary": "1000",
+    "food": "300",
+    "camp": "ST-55",
+    "offerDate": "19.05.2025",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "docText": "NEW GLOBAL TRADING AND CONTRACTING SERVICES CO WLL NGMP DIVISION NAME: {{name}} REF NO: {{ref_no}} PASSPORT NO: {{passport}} QID NO: {{qid}} MOB NO: {{mobile_no}} SUBJECT: OFFER LETTER Position Title: {{trade}} Reporting to: Operation Manager Basic Salary: QR {{salary}} QATAR RIYALS Food Allowance: QR {{food}} QATAR RIYALS Accommodation: Provided by the company Transportation: Provided by the company Work Schedule: Depends upon the working schedule of department or location where you will be assigned Normal working hours should be 9 hours and 1 hour lunch break total 10 hours After 10 hours duty overtime will be reflected only Terms: Company rules agreement policy and regulation needed to follow after the acceptance of this letter You are not allowed to go directly on the main client where you are working If you do so legal action and cons mutative amount may apply or it will lead to termination Three days of absent in one month salary will be deducted Place of Work: The company may assign you to any place or branches within Qatar Holiday and Rest Day: Qatar National Day National Sports Day Eid al Fitr and Eid al Adha Contract Duration: ONE MONTH AND EXTENDABLE FOR FURTHER NOTICE Probation Period: Three months During probation the company has the right to terminate the employee without obligation Duty Days: Depends upon the working schedule Off days duty only with approval of operation manager Vacation: Two months notice required otherwise salary will not be given This letter sets forth the terms of your employment For part time work NOC paper attachment is required Yours truly Chief Executive Officer Acknowledgement: I {{name}} have read and accepted the terms and conditions of this offer letter Signed on {{offerDate}} Camp Location: {{camp}}"
+  },
+  "": {
+    "name": "",
+    "trade": "",
+    "qid": "",
+    "passport": "",
+    "mobile_no": "",
+    "salary": "",
+    "food": "",
+    "camp": "",
+    "offerDate": "",
+    "docText": "",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "extra": {}
+  },
+  "1": {
+    "name": "ahemed",
+    "trade": "1",
+    "qid": "1",
+    "passport": "414356762",
+    "mobile_no": "0312-764321245",
+    "salary": "34445660",
+    "food": "fast food",
+    "camp": "qatar",
+    "offerDate": "",
+    "docText": "",
+    "attendance": {
+      "daily": {},
+      "leave": {
+        "from": "",
+        "to": "",
+        "reason": ""
+      }
+    },
+    "extra": {}
+  }
+}
